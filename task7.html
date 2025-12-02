@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p class="text">1.Lorem ipsum dolor sit amet consectetur adipisicing elit. At ducimus cum ullam quam quis sunt earum
+        fugit? Aspernatur pariatur possimus dignissimos ab inventore esse aut eum veritatis quam, eveniet fugiat!</p>
+    <p class="description">2.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Id explicabo architecto quisquam
+        blanditiis, velit dicta iste? Unde quod doloribus eaque, totam debitis delectus autem ex voluptatibus commodi,
+        sapiente, recusandae perspiciatis.</p>
+    <p class="description">3.Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore facere ab eos quisquam
+        cum itaque illo modi deserunt. Soluta explicabo odio tempora modi magnam quaerat iusto libero assumenda
+        distinctio a?</p>
+    <p class="text">4.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus doloremque impedit eos maxime
+        error esse? Accusantium quaerat quos animi temporibus veniam? Voluptatibus tempore minima a, vitae quidem
+        aperiam harum suscipit.</p>
+    <button class="btnDelit">Удалить</button>
+
+
+
+    <script>
+        const btnDelitEl = document.querySelector('.btnDelit');
+        const descriptionEl = document.querySelector('.description');
+
+        btnDelitEl.addEventListener('click', () => {
+            if (descriptionEl) {
+                descriptionEl.remove();
+            }
+        });
+
+    </script>
+</body>
+
+</html>

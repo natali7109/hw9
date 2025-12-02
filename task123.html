@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 class="title">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, labore!</h1>
+    <button class="btn">Скрыть</button>
+
+    <p class="text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <button class="btnColor">Синий</button>
+
+    <h1 class="textDynamic">Minus corporis iure nobis architecto dicta!</h1>
+    <button class="btnDynamic">Изменить текст</button>
+
+
+    <script>
+
+        const titleEl = document.querySelector('.title');
+        const btnEl = document.querySelector('.btn');
+
+        const textEl = document.querySelector('.text');
+        const btnColorEl = document.querySelector('.btnColor');
+
+        const textDynamicEl = document.querySelector('.textDynamic');
+        const btnDynamicEl = document.querySelector('.btnDynamic');
+
+
+
+
+        btnEl.addEventListener('click', () => {
+            if (titleEl.style.display === 'none') {
+                titleEl.style.display = 'block';
+                btnEl.textContent = 'Скрыть';
+            } else {
+                titleEl.style.display = 'none';
+                btnEl.textContent = 'Показать';
+            }
+        });
+
+
+        btnColorEl.addEventListener('click', () => {
+            if (textEl.style.color === 'blue') {
+                textEl.style.color = '';
+                btnColorEl.textContent = 'Сделать синим';
+            } else {
+                textEl.style.color = 'blue';
+                btnColorEl.textContent = 'Убрать синий';
+            }
+        });
+
+
+        btnDynamicEl.addEventListener('click', () => {
+            textDynamicEl.textContent = 'Привет, мир!';
+        });
+
+
+    </script>
+</body>
+
+</html>

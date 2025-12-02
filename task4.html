@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <h1>Задача 4/1</h1>
+        <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod unde enim saepe.
+            Consectetur accusamus eum repellat autem nesciunt nostrum voluptatum laudantium necessitatibus expedita
+            quidem ea, recusandae laborum magnam praesentium commodi.</p>
+    </div>
+    <div>
+        <h1>Задача 4/2</h1>
+        <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, repellat? Possimus, fugit
+            temporibus. Consequatur, voluptas quod, exercitationem consectetur nostrum cupiditate quia alias quisquam
+            nobis pariatur asperiores beatae veritatis reiciendis nisi.</p>
+    </div>
+    <div>
+        <h1>Задача 4/3</h1>
+        <p class="description">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita iusto nemo totam!
+            Facere dolore vero labore quibusdam itaque optio, corporis esse recusandae aperiam non debitis illum hic
+            minus voluptatibus repellat.</p>
+    </div>
+
+
+
+    <script>
+        const descriptionEl = document.querySelectorAll('.description');
+
+        descriptionEl.forEach(element => {
+            element.textContent = 'Измененный текст';
+        });
+
+        console.log('Найдено элементов:', document.querySelectorAll('.description').length);
+        document.querySelectorAll('.description').forEach((el, index) => {
+            console.log(`Элемент ${index + 1}:`, el.textContent);
+        });
+
+
+    </script>
+</body>
+
+</html>
